@@ -1,0 +1,119 @@
+*{
+    padding: 0;
+    margin: 0;
+   
+}
+body{
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+}
+ nav{
+    background-color: rgb(33, 32, 32);
+   padding: 5px;
+    
+}
+nav h1{
+  position: relative;
+ top: 14px;
+ left: 90px;
+}
+nav ul{
+    color: rgb(227, 221, 221);
+  list-style: none;
+  display: flex;
+  gap: 50px;
+ position: relative;
+ left: 640px;
+ top: -10px;
+}
+nav button{
+    position: relative;
+    left: 250px;
+    top: -3px;
+    padding: 8px 25px;
+    background-color: rgb(104, 180, 183);
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+      color: rgb(227, 221, 221);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav button:hover{
+background-color: white;
+color: rgb(104, 180, 183);
+font-weight: bold;
+}
+  /* nav bar 2 */
+ .nav2{
+     background-color: rgb(33, 32, 32);
+     position: relative;
+     top: 150px;
+}
+.nav2 ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    padding: 5px;
+    color: rgb(227, 221, 221);
+    position: relative;
+    left: 90px;
+    top: 25px;
+}
+.nav2 button{
+    padding: 8px 25px;
+    border-radius: 20px;
+    background-color: rgb(104, 180, 183);
+    border: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    top: -5px;
+}
+.nav2 button:hover{
+    background-color: white;
+    color: rgb(104, 180, 183);
+    font-weight: bold;
+}
+.nav2 h1{
+  position: relative;
+  left: 1080px;
+  top: -17px;
+  display: flex;
+}
+/* navbar 3 */
+ .nav3{
+    background-color: rgb(33, 32, 32);
+     position: relative;
+     top: 300px; 
+}
+.nav3 h1{
+  padding: 5px;
+  position: relative;
+  left: 90px;
+  top: 14px;
+}
+.nav3 ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    position: relative;
+    left:900px;
+    top: -14px;
+}
+.nav3 button{
+    padding: 8px 25px;
+    border-radius: 20px;
+    background-color: rgb(104, 180, 183);
+    border: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    top: -5px;
+}
+.nav3 button:hover{
+background-color: white;
+color: rgb(104, 180, 183);
+font-weight: bold;
+}   
+   
